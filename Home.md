@@ -1,31 +1,31 @@
+# TODO configuratie Centos7 WESP client    
 
-TODO-List configuratie Centos7 WESP client:
+  - Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software
+  - Uitschakelen wachtwoord VNC (/etc/gdm/Init/Default onderaan) service gdm restart na aanpassing.
 
-[]Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software
-[]Uitschakelen wachtwoord VNC (/etc/gdm/Init/Default onderaan) service gdm restart na aanpassing.
-[]Toevoegen san koppeling in/etc/fstab   -   //10.64.72.15/SAN01 /mnt/san cifs user=wespclient,pass=wesp$$san,noserverino,nounix,ro 0 0
-[]directory /usr/logkal/wesp aanmaken en bestanden copieren daarna chown wesp:wesp -R *
-[]iconen naar desktop kopiëren en wijzigen uitschakelen met chmod xxx -w
-[]crontabs instelen voor user wesp voor bestandopschoning.
+## Toevoegen san koppeling in/etc/fstab  
+   //10.64.72.15/SAN01 /mnt/san cifs user=wespclient,pass=wesp$$san,noserverino,nounix,ro 0 0
 
-      0 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1
-      30 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1
+## Add program directory  
+  - directory /usr/logkal/wesp aanmaken en bestanden copieren daarna chown wesp:wesp -R *
+  - iconen naar desktop kopiëren en wijzigen uitschakelen met chmod xxx -w
 
-**Extra voor de DOR**
-     0 10 * * * find /usr/local/wesp/wesp3/wesp_client_acc/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1
-     30 10 * * * find /usr/local/wesp/wesp3/wesp_client_acc/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1
-     0 11 * * * find /usr/local/wesp/wesp3/wesp_client_sim/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1
-    30 10 * * * find /usr/local/wesp/wesp3/wesp_client_sim/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1
+##  crontabs user wesp voor bestandopschoning.
+  0 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1  
+ 30 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1  
 
-**Optimize User space**
-[]Autologin bij user wesp instellen
-[]Belgisch toetsenbord toevoegen
-[]Lock screen uitschakelen vi All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
+**Extra crontab voor de DOR**  
+ 0 10 * * * find /usr/local/wesp/wesp3/wesp_client_acc/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1  
+30 10 * * * find /usr/local/wesp/wesp3/wesp_client_acc/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1  
+ 0 11 * * * find /usr/local/wesp/wesp3/wesp_client_sim/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1  
+30 10 * * * find /usr/local/wesp/wesp3/wesp_client_sim/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1  
 
+## Optimize User space
+ - Autologin bij user wesp instellen
+ - Belgisch toetsenbord toevoegen
+ - Lock screen uitschakelen vi All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
 
-
-**Printers Toevoegen**
-
-[]Konika Minolta 10.64.60.90 poort 9100 generic postscript level 2
-[]Generic PCL 5 / Generic PostScript Printer
-[]media size A4 instellen
+## Add Printers  
+  - Konika Minolta 10.64.60.90 poort 9100 generic postscript level 2
+  - Generic PostScript Printer
+  - media size A4 instellen
