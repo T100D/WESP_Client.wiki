@@ -1,4 +1,4 @@
-# TODO configuratie Centos7 WESP client    
+## TODO configuratie Centos7 WESP client    
 
   - Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software
   - Uitschakelen wachtwoord VNC (/etc/gdm/Init/Default onderaan) service gdm restart na aanpassing.
