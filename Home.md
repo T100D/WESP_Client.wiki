@@ -1,6 +1,12 @@
 ## TODO configuratie Centos7 WESP client    
 
-  - Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software
+## Verwijderen sotware
+  - Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software / gnome-disk-utility
+
+## Installeren software
+  - installeer alacarte en pas het gebruikers menu aan
+
+## Disable vnc password
   - Uitschakelen wachtwoord VNC (/etc/gdm/Init/Default onderaan) service gdm restart na aanpassing.
 
 ## Toevoegen san koppeling in/etc/fstab  
