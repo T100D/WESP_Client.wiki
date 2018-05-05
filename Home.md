@@ -4,7 +4,7 @@
   - Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software / gnome-disk-utility
 
 ### Installeren software
-  - installeer alacarte, hoop, nmon, mc 
+  - installeer alacarte, htop, nmon, mc 
 
 ### Enable VI syntax Highlighting
   - add "alias vi=vim" >> /etc/profile
@@ -31,6 +31,7 @@
 
 ### Optimize User space
  - Autologin bij user wesp instellen
+ - Screen always on bij energiebeheer
  - Menu application bijwerken met alacarte (verwijder ongewenste entries)
  - Voeg Terminal Icon toe met root functionaliteit
  - Belgisch toetsenbord toevoegen
