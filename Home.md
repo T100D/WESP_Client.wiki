@@ -4,7 +4,10 @@
   - Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software / gnome-disk-utility
 
 ## Installeren software
-  - installeer alacarte en pas het gebruikers menu aan
+  - installeer alacarte, hoop, nmon, mc 
+
+## Enable VI syntax Highlighting
+  - add "alias vi=vim" >> /etc/profile
 
 ## Disable vnc password
   - Uitschakelen wachtwoord VNC (/etc/gdm/Init/Default onderaan) service gdm restart na aanpassing.
@@ -13,7 +16,7 @@
    //10.64.72.15/SAN01 /mnt/san cifs user=*********,pass=*********,noserverino,nounix,ro 0 0
 
 ## Add program directory  
-  - directory /usr/logkal/wesp aanmaken en bestanden copieren daarna chown wesp:wesp -R *
+  - directory /usr/local/wesp aanmaken en bestanden copieren daarna chown wesp:wesp -R *
   - iconen naar desktop kopiëren en wijzigen uitschakelen met chmod xxx -w
 
 ##  crontabs user wesp voor bestand opschoning.
@@ -28,6 +31,7 @@
 
 ## Optimize User space
  - Autologin bij user wesp instellen
+ - Menu application bijwerken met alacarte
  - Belgisch toetsenbord toevoegen
  - Lock screen uitschakelen vi All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
 
