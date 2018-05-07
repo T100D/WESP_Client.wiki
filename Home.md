@@ -1,4 +1,4 @@
-## TODO configuratie Centos7 WESP client    
+## TODO configuration Centos7 WESP client    
 
 ### Remove software
   - vinagre / empathy / cheese / totem / gnome-boxes / gnome-software / gnome-disk-utility
