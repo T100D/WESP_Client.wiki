@@ -1,19 +1,19 @@
 ## TODO configuratie Centos7 WESP client    
 
-### Verwijderen sotware
-  - Verwijderen sotware: vinagre / empathy / cheese / totem / gnome-boxes / gnome-software / gnome-disk-utility
+### Remove software
+  - vinagre / empathy / cheese / totem / gnome-boxes / gnome-software / gnome-disk-utility
 
-### Installeren software
-  - installeer alacarte, htop, nmon, mc 
-  - instaleer check_mk agent
+### Install software
+  - alacarte, htop, nmon, mc 
+  - check_mk agent
 
 ### Enable VI syntax Highlighting
   - add "alias vi=vim" >> /etc/profile
 
 ### Disable vnc password
-  - Uitschakelen wachtwoord VNC (/etc/gdm/Init/Default) service gdm restart na aanpassing.
+  - Disable for VNC in /etc/gdm/Init/Default, service gdm restart afterwards.
 
-### Toevoegen san koppeling in/etc/fstab
+### Add SAN share in/etc/fstab
   - mkdir /mnt/san  
   - //10.64.72.15/SAN01 /mnt/san cifs user=*********,pass=*********,noserverino,nounix,ro 0 0
 
@@ -34,10 +34,10 @@
 ### Optimize User space
  - Autologin bij user wesp instellen
  - Screen always on bij energiebeheer
- - Menu application bijwerken met alacarte (verwijder ongewenste entries)
- - Voeg Terminal Icon toe met root functionaliteit
- - Belgisch toetsenbord toevoegen
- - Lock screen uitschakelen vi All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
+ - Edit application menue with alacarte (remove unwanted entries)
+ - Add Terminal Icon to desktop with root acces
+ - Add Belgium keyboard
+ - Disable Lock screen All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
 
 ### Add Printers  
   - Konika Minolta 10.64.60.90 poort 9100, Generic PostScript level 2 Printer, media size A4
