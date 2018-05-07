@@ -35,7 +35,7 @@
  - Autologin bij user wesp instellen
  - Screen always on bij energiebeheer
  - Edit application menue with alacarte (remove unwanted entries)
- - Add Terminal Icon to desktop with root acces
+ - Add Terminal Icon to desktop with root acces (gnome-terminal -e su | & permissions read-only
  - Add Belgium keyboard
  - Disable Lock screen All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
 
