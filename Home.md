@@ -11,11 +11,11 @@
   - add "alias vi=vim" >> /etc/profile
 
 ### Disable vnc password
-  - Disable for VNC in /etc/gdm/Init/Default & service gdm restart to eable it.
+  - Disable for VNC in /etc/gdm/Init/Default & service gdm restart to enable it.
 
 ### Add SAN share in/etc/fstab
   - mkdir /mnt/san  
-  - //10.64.72.15/SAN01 /mnt/san cifs user=*****,pass=*****,noserverino,nounix,ro,sec=ntlm 0 0
+  - //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0
   - Make it mount at boot time:  
     chmod +x /etc/rc.d/rc.local  
     add "sleep 10; mount /mnt/san" to rc.local  
