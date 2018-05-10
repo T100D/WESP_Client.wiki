@@ -1,11 +1,14 @@
 ## TODO configuration Centos7 WESP client    
 
 ### Remove software
-  - vinagre / empathy / cheese / totem / gnome-boxes / gnome-software / gnome-disk-utility
-
+```
+# yum remove -y vinagre empathy cheese totem gnome-boxes gnome-software gnome-disk-utility
+```
 ### Install software
-  - alacarte, htop, nmon, mc 
-  - check_mk agent
+```
+# yum install -y alacarte htop nmon mc 
+# yum localinstall -y check_mk agent
+```
 
 ### Enable VI syntax Highlighting
   - add "alias vi=vim" >> /etc/profile
