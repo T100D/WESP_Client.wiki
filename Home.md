@@ -13,10 +13,14 @@
 ### Disable vnc password
   - Disable for VNC in /etc/gdm/Init/Default & service gdm restart to enable it.
 
+### Configure VNC & desktop environment
+  - Modify /etc/gdm/Init/Default for single or dual monitor environment
+  - Modifi /home/wesp/.config/monitors.xml for the right desktop size 
+
 ### Configure SAN share
   - Create mountpoint & add mountpoint to /etc/stab
 ```  
-    # mkdir /etc/fstab
+    # mkdir /mnt/san
     //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0
 ```
   - Make it mount at boot time:
