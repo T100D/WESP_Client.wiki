@@ -15,26 +15,34 @@
 
 ### Add SAN share
   - mkdir /mnt/san
-  - Add mountpoint to /etc/fstab  
+  - Add mountpoint to /etc/fstab
+```  
     //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0
-  - Make it mount at boot time:  
+```
+  - Make it mount at boot time:
+
+``` 
     chmod +x /etc/rc.d/rc.local  
     add "sleep 10; mount /mnt/san" to rc.local  
+```
 
 ### Add program directory & copy software   
   - add directory /usr/local/wesp, copy files, chown wesp:wesp -R *
   - copy desktop program icons & prohibit changes > chmod xxx -w
 
 ###  add cronjobs for user wesp for file cleaning
+```
   0 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1  
  30 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1  
+```
 
 **Extra cronjobs DOR SIM/ACC Client**  
+```
  0 10 * * * find /usr/local/wesp/wesp3/wesp_client_acc/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1  
 30 10 * * * find /usr/local/wesp/wesp3/wesp_client_acc/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1  
  0 11 * * * find /usr/local/wesp/wesp3/wesp_client_sim/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1  
 30 10 * * * find /usr/local/wesp/wesp3/wesp_client_sim/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1  
-
+```
 ### Optimize User space
  - Set Autologin for user wesp
  - Screen always on in energy administration
