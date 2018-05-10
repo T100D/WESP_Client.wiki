@@ -13,10 +13,10 @@
 ### Disable vnc password
   - Disable for VNC in /etc/gdm/Init/Default & service gdm restart to enable it.
 
-### Add SAN share
-  - mkdir /mnt/san
-  - Add mountpoint to /etc/fstab
+### Configure SAN share
+  - Create mountpoint & add mountpoint to /etc/stab
 ```  
+    # mkdir /etc/fstab
     //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0
 ```
   - Make it mount at boot time:
