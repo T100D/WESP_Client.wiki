@@ -6,7 +6,7 @@
 ```
 ### Install software
 ```
-# yum install -y alacarte htop nmon mc 
+# yum install -y alacarte htop nmon mc lftp
 # yum localinstall -y check_mk agent
 ```
 
