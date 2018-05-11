@@ -63,5 +63,8 @@
  - Add Belgium keyboard for NDC Client
  - Disable Lock screen All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
 
+### Disable network changes by user
+  - Add "NM_CONTROLLED=no" >> /etc/sysconfig/network-scripts/ifcfg-<interface> 
+
 ### Add Printers  
   - Konika Minolta 10.64.60.90 port 9100, Generic PostScript level 2 Printer, media size A4
