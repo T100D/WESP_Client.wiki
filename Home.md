@@ -13,6 +13,11 @@
 ### Enable VI syntax Highlighting
   - add "alias vi=vim" >> /etc/profile
 
+### disable ssl certificate verification for lftp
+```
+   # echo "set ssl:verify-certificate no" >> /etc/lftp.conf
+```
+
 ### Disable vnc password
   - Disable for VNC in /etc/gdm/Init/Default & service gdm restart to enable it.
 
