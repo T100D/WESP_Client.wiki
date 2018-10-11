@@ -68,3 +68,6 @@
 
 ### Add Printers  
   - Konika Minolta 10.64.60.90 port 9100, Generic PostScript level 2 Printer, media size A4
+
+### Prohibit Shutdown by user
+  - Add 55-inhibit-shutdown.rules
