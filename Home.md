@@ -6,8 +6,20 @@
 ```
 ### Install software
 ```
-# yum install -y alacarte htop nmon mc lftp
+
+# yum install -y alacarte htop nmon mc lftp xinetd dconf-editor
 # yum localinstall -y check_mk agent
+```
+
+### Disable firewall
+```
+
+ # systemctl disable firewalld; systemctl stop firewalld
+```
+
+### Enable xinetd
+```
+ # systemctl enable xinetd; systemctl start xinetd
 ```
 
 ### Enable VI syntax Highlighting
@@ -62,6 +74,13 @@
  - Add Terminal Icon to desktop with root access (gnome-terminal -e su | & permissions read-only)
  - Add Belgium keyboard for NDC Client
  - Disable Lock screen All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
+ - Put gtk.css in /home/wesp/.config/gtk-3.0/ to reduce Application bar
+ - Change default icon-view "gsettings set org.gnome.nautilus.icon-view default-zoom-level standard"
+ - Change program buttons: ""gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close""
+ - Gnome Tweaks: workspaces >> 1
+ - Tweaeks: check all and adjust where needed
+ - Tweaks: Power Action >> Nothing 
+ - Smaller Windowlist: "/usr/share/gnome-shell/extensions/window-list@gnome-shell-extensions.gcampax.github.com/classic.css" and put hight to 1.5em
 
 ### Disable network changes by user
   - Add "NM_CONTROLLED=no" >> /etc/sysconfig/network-scripts/ifcfg-<interface> 
