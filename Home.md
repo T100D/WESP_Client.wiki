@@ -10,7 +10,20 @@
 # yum install -y alacarte htop nmon mc lftp xinetd dconf-editor
 # yum localinstall -y check_mk agent
 ```
+### Install Shell Extention
 
+Install shell extention Taskbar (https://extensions.gnome.org/extension/584/taskbar/) version 3.23/57  
+Configuration:
+  - Overview: Task Only
+  - Tasks (1): Label > App Name
+  - Tasks (1): Label > Width 120
+
+### Disable shell extention
+
+Disable Window-list
+```
+#  mv /usr/share/gnome-shell/extensions/window-list@gnome-shell-extensions.gcampax.github.com/ /root/
+```
 ### Disable firewall
 ```
 
