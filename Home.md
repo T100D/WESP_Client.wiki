@@ -7,7 +7,7 @@
 ### Install software
 ```
 
-# yum install -y alacarte htop nmon mc lftp xinetd dconf-editor
+# yum install -y alacarte htop nmon mc lftp xinetd
 # yum localinstall -y check_mk agent
 ```
 ### Install Shell Extention
