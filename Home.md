@@ -24,10 +24,12 @@ Disable Window-list
 ```
 #  mv /usr/share/gnome-shell/extensions/window-list@gnome-shell-extensions.gcampax.github.com/ /root/
 ```
-### Disable firewall
+### Disable services
 ```
-
- # systemctl disable firewalld; systemctl stop firewalld
+ # systemctl stop firewalld; systemctl disable firewalld
+ # systemctl stop postfix; systemctl disable postfix
+ # systemctl stop mdmonitor; systemctl disable mdmonitor
+ # systemctl stop smart; systemctl disable smart
 ```
 
 ### Enable xinetd
