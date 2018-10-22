@@ -2,7 +2,7 @@
 
 ### Remove software
 ```
-# yum remove -y vinagre empathy cheese totem gnome-boxes gnome-software gnome-disk-utility
+# yum remove -y vinagre empathy cheese totem gnome-boxes gnome-software gnome-disk-utility icedtea-web orca tigervnc-server-minimal firewall-config setroubleshoot-server gnome-packagekit
 ```
 ### Install software
 ```
