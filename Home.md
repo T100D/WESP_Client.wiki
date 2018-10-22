@@ -104,3 +104,11 @@ Disable Window-list
 
 ### Prohibit Shutdown by user
   - Add 55-inhibit-shutdown.rules
+
+### Complete hostsfile
+  - Add workstations to /ets/hosts
+
+### Apply bugfix for polkitd error
+```
+ # mv org.gnome.SettingsDaemon.Account.desktop /root/; sytemctl restart gdm; systemctl restart polkit
+```
