@@ -90,10 +90,13 @@ Disable Window-list
  - Put gtk.css in /home/wesp/.config/gtk-3.0/ to reduce Application bar
  - Change default icon-view "gsettings set org.gnome.nautilus.icon-view default-zoom-level standard"
  - Change program buttons: ""gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close""
- - Gnome Tweaks: workspaces >> 1
- - Tweaeks: check all and adjust where needed
+ - Tweaks: Top Bar, Show applications Menu > Off, enable show date
+ - Tweaks: Workspaces, number of workspaces to 1, workspace creation > static
+ - Tweaks: check all and adjust where needed
  - Tweaks: Power Action >> Nothing 
- - Smaller Windowlist: "/usr/share/gnome-shell/extensions/window-list@gnome-shell-extensions.gcampax.github.com/classic.css" and put hight to 1.5em
+ - Tweaks: Desktop enable icons on desktop, disable mounted volumes
+ - Put gtk.css in /home/wesp/.config/gtk-3.0/ (smaller titlebar)
+
 
 ### Disable network changes by user
   - Add "NM_CONTROLLED=no" >> /etc/sysconfig/network-scripts/ifcfg-<interface> 
