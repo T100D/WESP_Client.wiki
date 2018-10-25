@@ -112,3 +112,21 @@ Disable Window-list
 ```
  # mv org.gnome.SettingsDaemon.Account.desktop /root/; sytemctl restart gdm; systemctl restart polkit
 ```
+### Document tools
+
+ - gnome-tweak-tool
+ - alacarte
+
+### keyboard repeat error
+
+Testing code if it fails  
+```
+gsettings get org.gnome.desktop.peripherals.keyboard repeat  
+gsettings set org.gnome.desktop.peripherals.keyboard repeat true  
+```
+
+### Disable ctrl+alt+del
+```
+# systemctl mask ctrl-alt-del.target
+# systemctl daemon-reload
+```
