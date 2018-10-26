@@ -1,4 +1,4 @@
-## TODO configuration Centos7 WESP client    
+## Configuration Centos7 client setup
 
 ### Remove software
 ```
