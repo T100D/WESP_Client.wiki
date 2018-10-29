@@ -130,3 +130,12 @@ gsettings set org.gnome.desktop.peripherals.keyboard repeat true
 # systemctl mask ctrl-alt-del.target
 # systemctl daemon-reload
 ```
+
+### Opitmize open file limit
+edit /etc/security/limits.conf and add:
+```
+  root soft nofile 65536
+  root hard nofile 65536
+  * soft nofile 65536
+  * hard nofile 65536
+```
