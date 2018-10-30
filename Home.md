@@ -139,3 +139,12 @@ edit /etc/security/limits.conf and add:
   * soft nofile 65536
   * hard nofile 65536
 ```
+
+### Optimize Xorg for preveting memmory issue
+
+```
+# systemctl stop gdm
+# Xorg -configure
+# mv /root/xorg.conf.new /etc/X11/xorg.conf
+# systemclt start gdm
+```
