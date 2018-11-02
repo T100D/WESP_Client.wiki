@@ -147,11 +147,13 @@ edit /etc/security/limits.conf and add:
   * hard nofile 65536
 ```
 
-### Optimize Xorg for preveting memmory issue
-
+### Optimize Xorg for preveting memory issue & disable DPMS
 ```
 # systemctl stop gdm
 # Xorg -configure
 # mv /root/xorg.conf.new /etc/X11/xorg.conf
+
+add the following in section Monitor:
+	Option "DPMS" "false"
+
 # systemclt start gdm
-```
