@@ -31,6 +31,8 @@ Disable Window-list
  # systemctl stop mdmonitor; systemctl disable mdmonitor
  # systemctl stop smart; systemctl disable smart
  # systemctl enable xinetd; systemctl start xinetd
+ # systemctl enable ntpd; systemctl start ntpd
+ # systemctl stop bluetooth; systemctl disable bluetooth
 ```
 
 ### Enable VI syntax Highlighting
@@ -95,6 +97,11 @@ Disable Window-list
  - Tweaks: Desktop enable icons on desktop, disable mounted volumes
  - Put gtk.css in /home/wesp/.config/gtk-3.0/ (smaller titlebar)
 
+# Modify logon session list
+```
+# mv /usr/share/xsessions/gnome-custom-session.desktop /root/
+# mv /usr/share/xsessions/gnome.desktop /root/
+```
 
 ### Disable network changes by user
   - Add "NM_CONTROLLED=no" >> /etc/sysconfig/network-scripts/ifcfg-<interface> 
