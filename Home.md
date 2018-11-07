@@ -12,11 +12,13 @@
 ```
 ### Install Shell Extention
 
-Install shell extention Taskbar (https://extensions.gnome.org/extension/584/taskbar/) version 3.23/57  
+Install shell extention Taskbar (https://extensions.gnome.org/extension/584/taskbar/) version 3.32/57  
 Configuration:
   - Overview: Task Only
   - Tasks (1): Label > App Name
-  - Tasks (1): Label > Width 120
+  - Tasks (1): Label > Width 130
+  - Buttons: Disable Desktopbutton Click
+  - Misc: Activities & Applicaion & Hot Corner Menu & Dash: OFF
 
 ### Disable shell extention
 
@@ -33,6 +35,7 @@ Disable Window-list
  # systemctl enable xinetd; systemctl start xinetd
  # systemctl enable ntpd; systemctl start ntpd
  # systemctl stop bluetooth; systemctl disable bluetooth
+ # systemctl stop chronyd; systemctl disable chronyd
 ```
 
 ### Enable VI syntax Highlighting
@@ -97,11 +100,21 @@ Disable Window-list
  - Tweaks: Desktop enable icons on desktop, disable mounted volumes
  - Put gtk.css in /home/wesp/.config/gtk-3.0/ (smaller titlebar)
 
+### Disable screensaver at lock and logon screen
+
+ - gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-battery-timeout 0
+ - gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-timeout 0
+ - gsettings set org.gnome.desktop.session idle-delay 0
+
 # Modify logon session list
 ```
 # mv /usr/share/xsessions/gnome-custom-session.desktop /root/
 # mv /usr/share/xsessions/gnome.desktop /root/
 ```
+
+### Modify dconf settings
+  - dconf-editor /org/gnome/online-accounts > []  
+  - dconf-editor /org/gnome/desktop/lockdown/disable-lock-screen > true
 
 ### Disable network changes by user
   - Add "NM_CONTROLLED=no" >> /etc/sysconfig/network-scripts/ifcfg-<interface> 
