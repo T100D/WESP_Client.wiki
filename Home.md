@@ -7,7 +7,7 @@
 ### Install software
 ```
 
-# yum install -y alacarte htop nmon mc lftp xinetd
+# yum install -y alacarte htop nmon mc dconf-editor lftp xinetd
 # yum localinstall -y check_mk agent
 ```
 ### Install Shell Extention
@@ -22,10 +22,14 @@ Configuration:
 
 ### Disable shell extention
 
-Disable Window-list
+change/add NTP servers in /etc/ntp.conf
+
+Disable Window-list (bottom-panel)
 ```
 #  mv /usr/share/gnome-shell/extensions/window-list@gnome-shell-extensions.gcampax.github.com/ /root/
 ```
+### Configure ntpd
+
 ### Configure services
 ```
  # systemctl stop firewalld; systemctl disable firewalld
@@ -45,15 +49,13 @@ Disable Window-list
 
 ### disable ssl certificate verification for lftp
 ```
-   # echo "set ssl:verify-certificate no" >> /etc/lftp.conf
+  # echo "set ssl:verify-certificate no" >> /etc/lftp.conf
 ```
-
-### Disable vnc password
-  - Disable for VNC in /etc/gdm/Init/Default & service gdm restart to enable it.
 
 ### Configure VNC & desktop environment
   - Modify /etc/gdm/Init/Default for single or dual monitor environment
   - Modifi /home/wesp/.config/monitors.xml for the right desktop size 
+  - Disable VNC Password in /etc/gdm/Init/Default & service gdm restart to enable it.
 
 ### Configure SAN share
   - Create mountpoint & add mountpoint to /etc/stab
@@ -90,7 +92,7 @@ Disable Window-list
  - Screen always on in energy administration
  - Edit application menu with alacarte (remove unwanted entries)
  - Add Terminal Icon to desktop with root access (gnome-terminal -e su | & permissions read-only)
- - Add Belgium keyboard for NDC Client
+ - Add Belgium keyboard for NDC & HACC Client
  - Disable Lock screen All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
  - Put gtk.css in /home/wesp/.config/gtk-3.0/ to reduce Application bar
  - Change default icon-view "gsettings set org.gnome.nautilus.icon-view default-zoom-level standard"
@@ -123,6 +125,8 @@ Disable Window-list
 
 ### Add Printers  
   - Konika Minolta 10.64.60.90 port 9100, Generic PostScript level 2 Printer, media size A4
+  - Canon C5235i Diver download http://canonijdriver.com/canon-ir-adv-c5235i-driver/
+    - Unzip file & ./install.sh & follow procedure, type = socket ip 10.64.60.84:9100
 
 ### Prohibit Shutdown by user
   - Add 55-inhibit-shutdown.rules
@@ -138,6 +142,7 @@ Disable Window-list
 
  - gnome-tweak-tool
  - alacarte
+ - dconf-editor
 
 ### keyboard repeat error
 
@@ -162,7 +167,7 @@ edit /etc/security/limits.conf and add:
   * hard nofile 65536
 ```
 
-### Optimize Xorg for preveting memory issue & disable DPMS
+### Optimize Xorg for preventing memory issue & disable DPMS
 ```
 # systemctl stop gdm
 # Xorg -configure
