@@ -95,8 +95,6 @@ Disable Window-list (bottom-panel)
  - Add Belgium keyboard for NDC & HACC Client
  - Disable Lock screen All Settings / Power &  in APPLICATIONS -> SYSTEM TOOLS -> SETTINGS -> PRIVACY -> SCREEN LOCK?
  - Put gtk.css in /home/wesp/.config/gtk-3.0/ to reduce Application bar
- - Change default icon-view "gsettings set org.gnome.nautilus.icon-view default-zoom-level standard"
- - Change program buttons: ""gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close""
  - Tweaks: Top Bar, Show applications Menu > Off, enable show date
  - Tweaks: Workspaces, number of workspaces to 1, workspace creation > static
  - Tweaks: check all and adjust where needed
@@ -104,21 +102,22 @@ Disable Window-list (bottom-panel)
  - Tweaks: Desktop enable icons on desktop, disable mounted volumes
  - Put gtk.css in /home/wesp/.config/gtk-3.0/ (smaller titlebar)
 
-### Disable screensaver at lock and logon screen
-
- - gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-battery-timeout 0
- - gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-timeout 0
- - gsettings set org.gnome.desktop.session idle-delay 0
+### Optimze gnome settings
+```
+ # gsettings set org.gnome.nm-applet disable-wifi-create true
+ # gsettings set org.gnome.login-screen allowed-failures 100
+ # gsettings set org.gnome.nautilus.icon-view default-zoom-level standard
+ # gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close
+ # gsettings set org.gnome.online-accounts whitelisted-providers []
+ # gsettings set org.gnome.desktop.lockdown disable-lock-screen true
+ # gsettings set org.gnome.desktop.sound event-sounds false
+```
 
 # Modify logon session list
 ```
 # mv /usr/share/xsessions/gnome-custom-session.desktop /root/
 # mv /usr/share/xsessions/gnome.desktop /root/
 ```
-
-### Modify dconf settings
-  - dconf-editor /org/gnome/online-accounts > []  
-  - dconf-editor /org/gnome/desktop/lockdown/disable-lock-screen > true
 
 ### Disable network changes by user
   - Add "NM_CONTROLLED=no" >> /etc/sysconfig/network-scripts/ifcfg-<interface> 
