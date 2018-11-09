@@ -37,6 +37,7 @@ Disable Window-list
  # systemctl stop bluetooth; systemctl disable bluetooth
  # systemctl stop chronyd; systemctl disable chronyd
  # systemctl stop libvirtd.service; systemctl disable libvirtd.service
+ # systemctl stop libvirtd.service; systemctl disable libvirtd.service
 ```
 
 ### Enable VI syntax Highlighting
