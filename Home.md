@@ -6,10 +6,25 @@
 ```
 ### Install software
 ```
-
 # yum install -y alacarte htop nmon mc dconf-editor lftp xinetd
 # yum localinstall -y check_mk agent
 ```
+
+### Deny update of check-mk-agent in epel
+
+Add exclude in /etc/yum.repos.d/epel.repo as seen bellow:
+```
+[epel]
+name=Extra Packages for Enterprise Linux 7 - $basearch
+#baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch
+metalink=https://mirrors.fedoraproject.org/metalink?repo=epel-7&arch=$basearch
+failovermethod=priority
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
+exclude=check-mk-agent
+```
+
 ### Install Shell Extention
 
 Install shell extention Taskbar (https://extensions.gnome.org/extension/584/taskbar/) version 3.32/57  
