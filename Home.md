@@ -10,6 +10,10 @@
 # yum localinstall -y check_mk agent
 ```
 
+### Install software for acrobat dependencies
+```
+# yum install -y gtk-murrine-engine.x86_64 libmount.i686 libmount.x86_64
+```
 ### Deny update of check-mk-agent in epel
 
 Add exclude in /etc/yum.repos.d/epel.repo as seen bellow:
