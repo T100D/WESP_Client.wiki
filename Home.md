@@ -12,7 +12,7 @@
 
 ### Install software for acrobat dependencies
 ```
-# yum install -y gtk-murrine-engine.x86_64 libmount.i686 libmount.x86_64
+# yum install -y gtk-murrine-engine.x86_64 libmount.i686 libmount.x86_64 msttcorefonts
 ```
 ### Deny update of check-mk-agent in epel
 
