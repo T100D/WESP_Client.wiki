@@ -80,7 +80,8 @@ Disable Window-list (bottom-panel)
   - Create mountpoint & add mountpoint to /etc/stab
 ```  
     # mkdir /mnt/san
-    //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0
+    //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0  (Centos 7.5)
+    //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm,vers=1.0 0 0  (Centos 7.6)
 ```
   - Make it mount at boot time:
 
