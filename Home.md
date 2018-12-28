@@ -127,10 +127,11 @@ Disable Window-list (bottom-panel)
  # gsettings set org.gnome.nm-applet disable-wifi-create true
  # gsettings set org.gnome.login-screen allowed-failures 100
  # gsettings set org.gnome.nautilus.icon-view default-zoom-level standard
- # gsettings set org.gnome.desktop.wm.preferences button-layout ":minimize,maximize,close
  # gsettings set org.gnome.online-accounts whitelisted-providers []
  # gsettings set org.gnome.desktop.lockdown disable-lock-screen true
  # gsettings set org.gnome.desktop.sound event-sounds false
+
+ # gsettings set org.gnome.desktop.input-sources xkb-options ['numpad:microsoft', 'caps:shiftlock']
 ```
 
 # Modify logon session list
