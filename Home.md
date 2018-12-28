@@ -199,7 +199,7 @@ add the following in section Monitor:
 
 ### Disable oom-killer
 
-Add to /etc/sysctl.conf
-vm.overcommit_ratio = 100
-vm.overcommit_memory = 2
+Add to /etc/sysctl.conf  
+vm.overcommit_ratio = 100  
+vm.overcommit_memory = 2  
 
