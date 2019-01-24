@@ -10,9 +10,12 @@
 # yum localinstall -y check_mk agent
 ```
 
-### Install software for acrobat dependencies
+### Install software for acrobat/pdf 32bit dependencies
 ```
 # yum install -y gtk-murrine-engine.x86_64 libmount.i686 libmount.x86_64 msttcorefonts
+# yum install libpk-gtk-module.so (doorgevoerd incl dependancies, removes lib-gtk-error)
+# yum install libcanberra-gtk-module.so (doorgevoerd incl dependancies,removes lib-gtk-error)
+# yum install adwaita-gtk2-theme-3.28-2.el7.i686 (removes 'Unable to locate theme engine in module_path: "adwaita"' Error)
 ```
 ### Deny update of check-mk-agent in epel
 
