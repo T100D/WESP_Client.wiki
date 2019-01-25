@@ -17,6 +17,15 @@
 # yum install libcanberra-gtk-module.so (doorgevoerd incl dependancies,removes lib-gtk-error)
 # yum install adwaita-gtk2-theme-3.28-2.el7.i686 (removes 'Unable to locate theme engine in module_path: "adwaita"' Error)
 ```
+
+### Install en configure chromium browser
+```
+# yum install -y chromium
+
+vi /usr/share/applications/chromium-browser.desktop en vi ~/Desktop/chromium-browser.desktop
+Exec=chromium --password-store=basic %U
+```
+
 ### Deny update of check-mk-agent in epel
 
 Add exclude in /etc/yum.repos.d/epel.repo as seen bellow:
