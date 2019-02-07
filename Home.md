@@ -168,7 +168,7 @@ Disable Window-list (bottom-panel)
 
 ### Apply bugfix for polkitd error
 ```
- # mv org.gnome.SettingsDaemon.Account.desktop /root/; sytemctl restart gdm; systemctl restart polkit
+ # mv org.gnome.SettingsDaemon.Account.desktop /root/; systemctl restart polkit
 ```
 ### Document tools
 
