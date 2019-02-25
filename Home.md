@@ -219,5 +219,6 @@ vm.overcommit_ratio = 100
 vm.overcommit_memory = 2  
 ```
 ### Set promt with path for user wesp
-
+```
 echo 'export PS1="\u@\h:\w>"' >> /home/wesp/.bashrc
+```
