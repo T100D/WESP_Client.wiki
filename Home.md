@@ -13,12 +13,12 @@
 ### Install software for acrobat/pdf 32bit dependencies
 ```
 # yum install -y gtk-murrine-engine.x86_64 libmount.i686 libmount.x86_64 msttcorefonts
-# yum install libpk-gtk-module.so (doorgevoerd incl dependancies, removes lib-gtk-error)
-# yum install libcanberra-gtk-module.so (doorgevoerd incl dependancies,removes lib-gtk-error)
+# yum install libpk-gtk-module.so (incl. dependancies, removes lib-gtk-error)
+# yum install libcanberra-gtk-module.so (incl. dependancies,removes lib-gtk-error)
 # yum install adwaita-gtk2-theme-3.28-2.el7.i686 (removes 'Unable to locate theme engine in module_path: "adwaita"' Error)
 ```
 
-### Install en configure chromium browser
+### Install and configure chromium browser
 ```
 # yum install -y chromium
 
@@ -26,7 +26,7 @@ vi /usr/share/applications/chromium-browser.desktop en vi ~/Desktop/chromium-bro
 Exec=chromium --password-store=basic %U
 ```
 
-### Deny update of check-mk-agent in epel
+### Deny update of check-mk-agent from epel repo
 
 Add exclude in /etc/yum.repos.d/epel.repo as seen bellow:
 ```
@@ -51,15 +51,12 @@ Configuration:
   - Buttons: Disable Desktopbutton Click
   - Misc: Activities & Applicaion & Hot Corner Menu & Dash: OFF
 
-### Disable shell extention
-
-change/add NTP servers in /etc/ntp.conf
-
-Disable Window-list (bottom-panel)
+### Disable shell extention Window-list
 ```
 #  mv /usr/share/gnome-shell/extensions/window-list@gnome-shell-extensions.gcampax.github.com/ /root/
 ```
 ### Configure ntpd
+configure ntp servers in /etc/ntp.conf
 
 ### Configure services
 ```
@@ -99,7 +96,6 @@ Disable Window-list (bottom-panel)
     //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm,vers=1.0 0 0  (Centos 7.6)
 ```
   - Make it mount at boot time:
-
 ``` 
     # chmod +x /etc/rc.d/rc.local  
     # echo "sleep 10; mount /mnt/san" >> /etc/rc.local  
