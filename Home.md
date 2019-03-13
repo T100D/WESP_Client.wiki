@@ -72,7 +72,10 @@ Disable Window-list (bottom-panel)
  # systemctl stop bluetooth; systemctl disable bluetooth
  # systemctl stop chronyd; systemctl disable chronyd
  # systemctl stop libvirtd.service; systemctl disable libvirtd.service
- # systemctl stop libvirtd.service; systemctl disable libvirtd.service
+ # systemctl stop bolt; systemctl disable bolt
+ # systemctl stop avahi-daemon; systemctl disable avahi-daemon
+ # systemctl stop ModemManager; systemctl disable ModemManager
+ # systemctl stop wpa_supplicant; systemctl disable wpa_supplicant
 ```
 
 ### Enable VI syntax Highlighting
