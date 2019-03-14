@@ -141,7 +141,6 @@ configure ntp servers in /etc/ntp.conf
  # gsettings set org.gnome.online-accounts whitelisted-providers []
  # gsettings set org.gnome.desktop.lockdown disable-lock-screen true
  # gsettings set org.gnome.desktop.sound event-sounds false
-
  # gsettings set org.gnome.desktop.input-sources xkb-options ['numpad:microsoft', 'caps:shiftlock']
 ```
 
@@ -166,9 +165,12 @@ configure ntp servers in /etc/ntp.conf
   - Add workstations to /ets/hosts
 
 ### Apply bugfix for polkitd error
+This error shows itself by 10 to 15% cpu for polkitd and many kernel process creations  
+Below two possible solutions, gsettings is the prefered one.
 ```
- # mv org.gnome.SettingsDaemon.Account.desktop /root/; systemctl restart polkit
-```
+ # mv /etc/xdg/autostart/org.gnome.SettingsDaemon.Account.desktop /root/;systemctl restart polkit
+ # gsettings set org.gnome.settings-daemon.plugins.account notify-period 0 (in the desktop as user wesp & root)
+
 ### Document tools
 
  - gnome-tweak-tool
