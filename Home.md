@@ -70,7 +70,6 @@ configure ntp servers in /etc/ntp.conf
  # systemctl stop chronyd; systemctl disable chronyd
  # systemctl stop libvirtd.service; systemctl disable libvirtd.service
  # systemctl stop bolt; systemctl disable bolt
- # systemctl stop avahi-daemon; systemctl disable avahi-daemon
  # systemctl stop ModemManager; systemctl disable ModemManager
  # systemctl stop wpa_supplicant; systemctl disable wpa_supplicant
 ```
