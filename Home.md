@@ -223,3 +223,14 @@ vm.overcommit_memory = 2
 ```
 echo 'export PS1="\u@\h:\w>"' >> /home/wesp/.bashrc
 ```
+
+### Backup & restore gnome settings
+Backup
+```
+dconf dump /org/gnome/ > backup-gnome.txt
+```
+
+Restore
+```
+dconf load /org/gnome/ < backup.txt
+```
