@@ -74,8 +74,12 @@ configure ntp servers in /etc/ntp.conf
  # systemctl stop wpa_supplicant; systemctl disable wpa_supplicant
 ```
 
-### Enable VI syntax Highlighting
+### Enable VI syntax Highlighting (install VIM when needed)
   - add "alias vi=vim" >> /etc/profile
+
+### Tweak bash enviroment
+  - add export PS1="\u@\h:\w>" >> /home/wesp/.bashrc
+  - add alias cdw='cd /usr/local/wesp/wesp3' >> /home/wesp/.bashrc
 
 ### disable ssl certificate verification for lftp
 ```
