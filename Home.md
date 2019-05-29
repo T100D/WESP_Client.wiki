@@ -87,6 +87,8 @@ configure ntp servers in /etc/ntp.conf
 ```
 
 ### Configure VNC & desktop environment
+  - Set enviroment to "Nederlands" in Region and language (WESP depends on it)
+  - Set Formats to "Nederlands" in Region and Language (WESP depends on it)
   - Modify /etc/gdm/Init/Default for single or dual monitor environment
   - Modifi /home/wesp/.config/monitors.xml for the right desktop size 
   - Disable VNC Password in /etc/gdm/Init/Default & service gdm restart to enable it.
