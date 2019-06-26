@@ -175,6 +175,7 @@ Below two possible solutions, gsettings is the prefered one.
 ```
  # mv /etc/xdg/autostart/org.gnome.SettingsDaemon.Account.desktop /root/;systemctl restart polkit
  # gsettings set org.gnome.settings-daemon.plugins.account notify-period 0 (in the desktop as user wesp & root)
+```
 
 ### Document tools
 
@@ -230,12 +231,17 @@ echo 'export PS1="\u@\h:\w>"' >> /home/wesp/.bashrc
 ```
 
 ### Backup & restore gnome settings
-Backup
+**Backup**
 ```
 dconf dump /org/gnome/ > backup-gnome.txt
 ```
 
-Restore
+**Restore**
 ```
 dconf load /org/gnome/ < backup.txt
+```
+
+### Alterations due to system en resource problems
+```
+#  yum remove -y spice-vdagent spice-server spice-glib spice-gtk3
 ```
