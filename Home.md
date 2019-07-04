@@ -61,7 +61,6 @@ configure ntp servers in /etc/ntp.conf
 ### Configure services
 ```
  # systemctl stop firewalld; systemctl disable firewalld
- # systemctl stop postfix; systemctl disable postfix
  # systemctl stop mdmonitor; systemctl disable mdmonitor
  # systemctl stop smart; systemctl disable smart
  # systemctl enable xinetd; systemctl start xinetd
