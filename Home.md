@@ -244,3 +244,8 @@ dconf load /org/gnome/ < backup.txt
 ```
 #  yum remove -y spice-vdagent spice-server spice-glib spice-gtk3
 ```
+
+### Add JAVA_HOME for the wesp user
+```
+echo "export JAVA_HOME=/usr/local/wesp/wesp3/java/jre/bin/java" >> /home/wesp/.bash_profile
+```
