@@ -111,8 +111,8 @@ configure ntp servers in /etc/ntp.conf
 
 ###  add cronjobs for user wesp for file cleaning
 ```
-  0 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +7 -exec gzip "{}" \; > /dev/null 2>&1  
- 30 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +60 -exec rm "{}" \; > /dev/null 2>&1  
+  0 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +7 -exec gzip "{}" \; &> /dev/null  
+ 30 09 * * * find /usr/local/wesp/wesp3/wesp_client/log -name '*log*' -mtime +60 -exec rm "{}" \; &> /dev/null  
 ```
 
 **Extra cronjobs DOR SIM/ACC Client**  
