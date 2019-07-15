@@ -91,6 +91,7 @@ configure ntp servers in /etc/ntp.conf
   - Modify /etc/gdm/Init/Default for single or dual monitor environment
   - Modifi /home/wesp/.config/monitors.xml for the right desktop size 
   - Disable VNC Password in /etc/gdm/Init/Default & service gdm restart to enable it.
+  - Set color profile sRGB for the monitor.
 
 ### Configure SAN share
   - Create mountpoint & add mountpoint to /etc/stab
