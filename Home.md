@@ -149,7 +149,7 @@ configure ntp servers in /etc/ntp.conf
  # gsettings set org.gnome.desktop.input-sources xkb-options ['numpad:microsoft', 'caps:shiftlock']
 ```
 
-# Modify logon session list
+### Modify logon session list
 ```
 # mv /usr/share/xsessions/gnome-custom-session.desktop /root/
 # mv /usr/share/xsessions/gnome.desktop /root/
