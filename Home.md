@@ -98,7 +98,7 @@ configure ntp servers in /etc/ntp.conf
 ```  
     # mkdir /mnt/san
     //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0  (Centos 7.5)
-    //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm,vers=1.0 0 0  (Centos 7.6)
+    //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,rsize=61440,ro,sec=ntlm,vers=1.0 0 0  (Centos 7.6)
 ```
   - Make it mount at boot time:
 ``` 
