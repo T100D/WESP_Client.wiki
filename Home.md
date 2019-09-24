@@ -41,6 +41,20 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 exclude=check-mk-agent
 ```
 
+### Denay update of CentOS release tot Centos 7.7
+
+Add exclude in /etc/yum.repos.d/CentOS-Base.repo as seen bellow:  
+```
+[base]
+name=CentOS-$releasever - Base
+mirrorlist=http://mirrorlist.centos.org/?release=$releasever&arch=$basearch&repo=os&infra=$infra
+#baseurl=http://mirror.centos.org/centos/$releasever/os/$basearch/
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+enabled=1
+exclude=centos-release
+```
+
 ### Install Shell Extention
 
 Install shell extention Taskbar (https://extensions.gnome.org/extension/584/taskbar/) version 3.32/57  
