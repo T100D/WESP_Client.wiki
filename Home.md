@@ -41,7 +41,7 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 exclude=check-mk-agent
 ```
 
-### Deny update of CentOS release tot Centos 7.7
+### Deny update of CentOS release to Centos 7.7
 
 Add exclude in /etc/yum.repos.d/CentOS-Base.repo as seen bellow:  
 ```
