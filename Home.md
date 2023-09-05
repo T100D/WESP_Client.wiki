@@ -31,7 +31,6 @@ Exec=chromium --password-store=basic %U
 --disable-gpu -no-xshm
 
 Exec=chromium --password-store=basic -disable-gpu --no-xshm %U
-
 ```
 
 ### Install Google-Chrome
@@ -55,6 +54,20 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 exclude=check-mk-agent
 ```
 
+### Install Shell Extention (declined from centos 7.7)
+
+Install shell extention Taskbar (https://extensions.gnome.org/extension/584/taskbar/) version 3.32/57  
+Configuration:
+  - Overview: Task Only
+  - Tasks (1): Label > App Name
+  - Tasks (1): Label > Width 130
+  - Buttons: Disable Desktopbutton Click
+  - Misc: Activities & Applicaion & Hot Corner Menu & Dash: OFF
+
+### Disable shell extention Window-list (declined from centos 7.7)
+```
+mv /usr/share/gnome-shell/extensions/window-list@gnome-shell-extensions.gcampax.github.com/ /root/
+```
 ### Configure ntpd
 configure ntp servers in /etc/ntp.conf
 
@@ -102,6 +115,7 @@ systemctl disable ipsec; systemctl mask ipsec
 mkdir /mnt/san
 
 add to /etc/fstab
+    //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,ro,sec=ntlm 0 0  (Centos 7.5)
     //10.64.72.15/SAN01 /mnt/san cifs user=xxxx,pass=xxxx,noserverino,nounix,rsize=61440,ro,sec=ntlm,vers=1.0 0 0  (Centos 7.6)
 ```
   - Make it mount at boot time:
@@ -152,6 +166,7 @@ gsettings set org.gnome.desktop.lockdown disable-lock-screen true
 gsettings set org.gnome.desktop.sound event-sounds false
 gsettings set org.gnome.desktop.input-sources xkb-options ['numpad:microsoft', 'caps:shiftlock']
 gsettings set org.gnome.desktop.session idle-delay 0
+  later additions
 gsettings set org.gnome.settings-daemon.plugins.color night-light-enabled false
 gsettings set org.gnome.settings-daemon.plugins.power idle-dim false
 gsettings set org.gnome.settings-daemon.plugins.power ambient-enabled false
@@ -172,7 +187,7 @@ mv /usr/share/xsessions/gnome.desktop /root/
 ### Add Printers  
   - Konika Minolta 10.64.60.90 port 9100, Generic PostScript level 2 Printer, media size A4
   - Canon C5235i Diver download http://canonijdriver.com/canon-ir-adv-c5235i-driver/
-  - Unzip file & ./install.sh & follow procedure, type = socket ip 10.64.60.84:9100
+    - Unzip file & ./install.sh & follow procedure, type = socket ip 10.64.60.84:9100
 
 ### Prohibit Shutdown by user
   - Add 55-inhibit-shutdown.rules >> /etc/polkit-1/rules.d/
@@ -266,4 +281,14 @@ create a folder /usr/local/wesp/wesp3/jolokia and put the agent in this director
 Add the following to the start command in: /usr/local/wesp/wesp3/wesp_client/start/StartWespPROD.sh
 ```
 -javaagent:/usr/local/wesp/wesp3/jolokia/jolokia-jvm-1.6.2-agent.jar=port=8080
+```
+
+### Optimize disk speed
+Make modifications to /etc/fstab for better diskspeed of the system, the added parameters are noatime and nobarrier.
+
+```
+/dev/mapper/centos_wspcvl--wstndc-root /                       xfs     defaults,noatime,nobarrier        0 0
+UUID=b3fd6416-68d5-4812-b099-ca0ba280af03 /boot                   xfs     defaults        0 0
+/dev/mapper/centos_wspcvl--wstndc-home /home                   xfs     defaults,noatime,nobarrier        0 0
+/dev/mapper/centos_wspcvl--wstndc-swap swap                    swap    defaults,noatime,nobarrier        0 0
 ```
